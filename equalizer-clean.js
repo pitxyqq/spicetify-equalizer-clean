@@ -1,5 +1,5 @@
 // NAME: Equalizer Clean
-// AUTHOR: you
+// AUTHOR: pitxyqq
 // VERSION: 1.1.0
 // DESCRIPTION: Equalizer with presets, bass controls and saved configurations.
 
